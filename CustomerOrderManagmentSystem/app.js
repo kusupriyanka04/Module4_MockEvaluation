@@ -2,8 +2,8 @@ import express from "express";
 import dotenv from "dotenv";
 import cors from "cors";
 
-import customerRoutes from "./routes/customer.routes";
-import orderRoutes from "./routes/customer.routes";
+import customerRoutes from "./routes/customer.routes.js";
+import orderRoutes from "./routes/order.routes.js";
 
 dotenv.config();
 

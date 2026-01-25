@@ -1,5 +1,5 @@
 import supabase from "../supabase.js";
-import { validateOrder } from "../validations/orderValidation.js";
+import { validateOrder } from "../validations/order.validation.js";
 
 export const addOrder = async (req, res) => {
   const errorMsg = validateOrder(req.body);

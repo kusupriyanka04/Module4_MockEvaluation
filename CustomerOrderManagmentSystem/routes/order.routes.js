@@ -6,7 +6,7 @@ import {
     deleteOrder
  } from "../controllers/orderController";
 
- export const router = Router();
+ export const orderRoutes = Router();
 
  router.post("/add-order", addOrder);
  router.get("/get-my-orders/:customerId", getOrders);
