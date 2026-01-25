@@ -3,6 +3,6 @@ import { deleteCustomer, registerCustomer } from "../controllers/customerControl
 
 export const customerRoutes = Router();
 
-router.post("/register", registerCustomer);
-router.delete("/:customerId", deleteCustomer);
+customerRoutes.post("/register", registerCustomer);
+customerRoutes.delete("/:customerId", deleteCustomer);
 

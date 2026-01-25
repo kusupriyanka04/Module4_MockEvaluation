@@ -8,7 +8,7 @@ import {
 
  export const orderRoutes = Router();
 
- router.post("/add-order", addOrder);
- router.get("/get-my-orders/:customerId", getOrders);
- router.put("/update-order/:orderId", updateOrder);
- router.delete("delete-order/:orderId", deleteOrder)
+ orderRoutes.post("/add-order", addOrder);
+ orderRoutes.get("/get-my-orders/:customerId", getOrders);
+ orderRoutes.put("/update-order/:orderId", updateOrder);
+ orderRoutes.delete("delete-order/:orderId", deleteOrder)
